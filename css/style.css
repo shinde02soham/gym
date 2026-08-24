@@ -1,0 +1,584 @@
+:root {
+    --main-font: "PT Sans", sans-serif;
+}
+
+.sect1 h1 {
+    color: rgb(0, 0, 0);
+}
+
+.nav {
+    display: none;
+}
+
+.bi-list {
+    font-size: 30px;
+    color: black;
+}
+
+.menu{
+    font-family: "PT Sans", sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    background: #242424;
+    color: #fff;
+    padding: 2px 2px;
+    font-weight: 700;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.menu i{
+    color: #fff;
+    font-size: 20px;
+}
+
+ul li a {
+    text-decoration: none;
+    color: white;
+    
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+ul li a.active {
+    background: yellow;
+    color: black;
+}
+
+ul li a:hover {
+    background: yellow;
+    color: black;
+    padding: 6px 12px;
+}
+
+ul li:first-child a {
+    background-color: yellow;
+    color: black;
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+
+.sect1 a {
+    color: black;
+    font-size: 20px;
+    font-weight: 700;
+    color: #353535;
+}
+
+.sect1 h2 {
+    background-color: yellow;
+    color: black;
+    padding: 5px;
+    font-family: "PT Sans", sans-serif;
+}
+
+.sect1 p {
+    width: 294px;
+
+
+}
+
+.bar :hover {
+    background-color: yellow;
+}
+
+.bar {
+    color: black;
+    font-weight: bold;
+    list-style: none;
+}
+
+.bar a {
+    text-decoration: none;
+    color: black;
+}
+
+.sect2 {
+    background-image: url(../images/background/hero-bg.jpg);
+    background-position: center;
+    height: 600px;
+    background-size: cover;
+    padding-top: 12%;
+    padding-bottom: 12%;
+}
+
+
+
+
+.sect2 h2 {
+    color: white;
+    padding-top: 10%;
+    font-size: 28px; 
+    font-weight: 900;
+    font-family: "PT Sans", sans-serif;
+    text-transform: uppercase;
+}
+
+.sect2 strong {
+    color: yellow;
+    margin-top: 30%;
+}
+
+.icon-style {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: black;
+    font-size: 60px;
+}
+
+.intense {
+    font-family: "PT Sans", sans-serif;
+    color: #353535;
+    font-weight: 500;
+    font-size: 24px;
+    margin-top: 15px;
+}
+
+.donec {
+    font-size: 14px;
+    color: #505050;
+    line-height: 2;
+    letter-spacing: 1.5px;
+    font-family: "PT Sans", sans-serif;
+}
+
+.sect2 .btn-warning {
+    border: none;
+    color: white;
+    font-size: larger;
+    margin-top: 50px;
+    padding: 15px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.container h2 {
+    font-family: "PT Sans", sans-serif;
+    /* padding-top:  10%; */
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.real{
+    padding-top: 10%;
+    padding-bottom: 10%;
+
+}
+.container h2 strong {
+    background-color: yellow;
+    color: black;
+}
+
+.sect2 button {
+    font-family: "PT Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 20px 40px;
+    border: none;
+    background: #fcff18;
+    color: #353535;
+}
+
+
+
+.icon-style {
+    font-size: 40px;
+    padding: 20px;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+
+.feature-box {
+    padding: 25px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.feature-box:hover .icon-style {
+    background-color: yellow;
+    color: black;
+}
+
+.feature-box:hover {
+    cursor: pointer;
+}
+
+.sect3 {
+    background-image: url(../images/background/add-bg.jpg);
+    height: 700px;
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;
+    margin-top: 20px;
+}
+
+.sect3 h3 {
+    color: aliceblue;
+    font-size: 40px;
+    padding-top: 20%;
+    margin: 20px;
+}
+
+.sect3 button {
+   
+    background-color: yellow;
+    color: black;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 20px 40px;
+    border: none;
+    border-radius: none;
+     font-family: "PT Sans-serif";
+     margin-top: 22px;
+    
+
+}
+
+.sect3 strong {
+    color: yellow;
+}
+
+.sect3 p {
+    font-family: "PT Sans", sans-serif;
+    color: white;
+}
+
+.sect3 img {
+    margin: 15px;
+}
+
+.sect3-mob {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.sect4 p {
+    font-family: "PT Sans", sans-serif;
+    color: #505050;
+    line-height: 2;
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.sect4 h6 {
+    background-color: yellow;
+    width: 75px;
+    font-size: 30px;
+    margin: 0 auto;
+}
+
+.sect4 {
+    padding-bottom: 80px;
+}
+
+.sect5 {
+    padding-top: 10%;
+    padding-bottom: 10%;
+}
+
+.sect5 h2 {
+    text-align: center;
+    color: #353535;
+}
+
+.sect5 mark {
+    color: #353535;
+    background: yellow;
+}
+
+.sect5 h5 {
+    color: #353535;
+    font-weight: 700;
+    line-height: 1;
+    font-family: "PT Sans", sans-serif;
+}
+
+.sect5 p {
+    font-family: "PT Sans", sans-serif;
+    color: #353535;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+
+
+.sect7 {
+    background-image: url(../images/background/newsletter-bg.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 60px 0;
+}
+
+
+.sect7 h2 {
+    font-family: "PT Sans", sans-serif;
+    color: #fff;
+    font-size: 28px;
+}
+
+.email {
+    border: none;
+    outline: none;
+    border-radius: 4px;
+    min-width: 250px;
+}
+.btn-warning {
+    background: #fcff18;
+    color: #353535;
+    font-weight: 700;
+    border: none;
+}
+
+
+@media (max-width: 576px) {
+    .sect7 h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .email {
+        width: 100%;
+    }
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+}
+.sect8 {
+    background-image: url(../images/background/footer-bg.jpg);
+    background-position: center;
+    background-size: cover;
+   padding-top: 10%;
+   padding-bottom: 10%;
+}
+
+.sect8 h5 {
+    font-family: "PT Sans", sans-serif;
+  
+    font-size: 24px;
+}
+
+.sect8 p {
+    color: #b5babc;
+    line-height: 1.8;
+    font-size: 16px;
+    font-family: "PT Sans", sans-serif;
+   
+}
+
+.right p {
+    font-size: 16px;
+    color: #505050;
+    line-height: 2;
+}
+
+.icon {
+    color: yellow;
+    font-size: 22px;
+}
+
+.text {
+    color: white;
+    padding-top: 40%;
+   
+}
+
+.black {
+    background-color: black;
+    color: aliceblue;
+    
+}
+
+.black button {
+    background-color: yellow;
+    color: black;
+}
+
+.mail {
+    width: 50%;
+    height: 25px;
+    
+}
+
+.height {
+    width: 50%;
+    height: 25px;
+}
+
+.footer-nav {
+    font-family: "PT Sans", sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.me1 {
+
+    height: 25px;
+}
+
+.intense {
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+.sect8 p,
+.sect8 h5,
+.footer-nav,
+.right p {
+    margin-bottom: 0;
+}
+
+.right {
+    margin-top: 10px !important;
+    padding-bottom: 0;
+}
+
+.container,
+.row {
+    margin-bottom: 0;
+}
+
+.footer-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.footer-box img {
+    width: 20px;
+    height: auto;
+}
+
+.footer-box p {
+    margin: 0;
+    color: #b5babc;
+    line-height: 1.5;
+}
+
+.icon i {
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+}
+
+
+
+.sect6{
+    padding:80px 0;
+    padding-top: 16%;
+}
+
+.bmi h2{
+    font-size:48px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.bmi strong{
+    background:#ffd400;
+    color:#000;
+    padding:0 8px;
+}
+
+.bmi p{
+    color:#666;
+    line-height:1.8;
+}
+
+.black{
+    background:#242424;
+    padding:40px;
+
+}
+
+.black input{
+    height:55px;
+    border: none;
+}
+
+.black button{
+    height:50px;
+    font-weight:600;
+}
+
+.bmi-img{
+    width: 90%;
+    height:500px;
+    object-fit:cover;
+    left: 0;
+    top: 0;
+   background-position: top center;
+}
+
+
+
+@media(max-width:991px){
+
+    .bmi{
+        text-align:center;
+        padding:0 15px;
+    }
+
+    .bmi h2{
+        font-size:36px;
+    }
+
+    .black{
+        padding:25px;
+    }
+
+    
+    
+}
+
+
+
+
+@media (max-width: 320px) {
+    .sect2 h2 {
+        font-size: 35px;
+        padding-top: 25%;
+    }
+}
+
+
+@media (min-width: 768px) {
+    .sect2 h2 {
+        font-size: 38px;
+    }
+}
+
+
+@media (min-width: 992px) {
+    .sect2 h2 {
+        font-size: 55px;
+    }
+}
+
+
+
+.sect1 p {
+    width: 294px;
+    padding: 44px 52px;
+}
+
+@media (min-width: 992px) {
+    .sect1 p {
+        width: 100%;
+    }
+}
+
+
+
+@media (max-width: 320px) {
+
+    .sect3 h3{
+        font-size: 27px;
+    }
+}
